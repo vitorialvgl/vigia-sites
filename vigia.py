@@ -6,7 +6,7 @@ sites=[
     "https://holandapiercing.netlify.app",
     "https://portifolio-laisgl.netlify.app",
     "https://laco-game.vitorialvgl.workers.dev/"]
-    caiu = False
+caiu = False
 for site in sites:
     try:
         resposta=urllib.request.urlopen(site, timeout=10)
