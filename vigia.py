@@ -13,7 +13,7 @@ for site in sites:
         print(site, "-> NO AR", resposta.status)
     except Exception as erro:
         print(site, "-> CAIU",erro)
-      caiu = True 
+        caiu = True 
 if caiu:
   sys.exit(1)
         
